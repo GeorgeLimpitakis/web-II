@@ -14,7 +14,11 @@
    ```bash
    python3 -m venv http_lab
    source http_lab/bin/activate  # macOS/Linux
-   # ή Scripts\activate.bat  # Windows
+   # ή bin\activate  # Windows
+   ```
+   Σε περίπτωση που εμβανίσει μύνημα σφάλματος λόγο δικαιωμάτων στυα Windows
+   ```
+   Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
    ```
 
 3. **Package Installation**:
